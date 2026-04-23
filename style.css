@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color:#ECEFF4 ;
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    padding: 12px 30px;
+    justify-content: space-between;
+    color:#3F46A4;
+    background-color: white;
+}
+
+.menu{
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+.menu a{
+    color: grey;
+    text-decoration: none;
+
+}
+.hero{
+    display: flex;
+    background-color: #dd8f19;
+    margin: 20px;
+    border-radius: 4px;
+    height: 600px;
+    align-items: center;
+}
+
+.left{
+    padding: 15px 20px;
+    width: 60%;
+    
+}
+.left h1{
+    font-weight: bold;
+    color:#3F46A4;
+    padding-bottom: 15px ;
+
+}
+.left h3{
+    font-weight: 100;
+}
+.left p{
+    font-size: 16px;
+    padding-bottom: 15px;
+}
+.features{
+    color: #0a4a8f;
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    list-style: none;
+    margin-bottom: 10px;
+    padding-left: 0px;
+
+}
+.features li{
+     display: flex;
+    
+}
+
+.box{
+    height: 10px;
+    width: 10px;
+    background-color: #50AD50;
+     margin-right: 4px;
+}
+.btn{
+    cursor: pointer;
+    padding: 10px;
+    border-radius: 4px;
+    border: none;
+}
+.green{
+    background-color: #50AD50;
+    color:aliceblue
+}
+.outline{
+    color: #3F46A4;
+    border:1px solid #3F46A4;
+}
+
+.right{
+    background-color: white;
+    padding: 0px 20px;
+    width: 40%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.right h2{
+    text-align: center;
+    color: #3F46A4;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+
+}
+.field{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+.field label{
+    color: gray;
+}
+input{
+    height: 40px;
+    padding-left: 8px;
+
+}
+.agree{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.agree span{
+    color: #50AD50;
+}
+form button{
+    color: white;
+    background-color: blue;
+}
+
+.right p{
+    text-align: center;
+    margin-top: 10px;
+}
+.right p span{
+    color: #50AD50;
+}
